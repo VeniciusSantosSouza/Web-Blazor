@@ -1,0 +1,201 @@
+﻿@page "/useredit/{Id:int}"
+@using Tickets.Web.Models.Dto
+@inject Tickets.Web.Services.UserEditService UserEditService
+@inject NavigationManager Nav
+
+<link href="css/users/userEdit.css" rel="stylesheet" />
+
+<div class="tab-edit">
+    <img src="Imgs/Logo/Logolmg.png" class="img-logo-edit">
+</div>
+
+<div class="container body-edit">
+    <div class="row justify-content-center">
+        <div class="col-12 col-md-10 col-lg-8 d-flex justify-content-end">
+            <NavLink href="/users" class="button-back-edit text-center">Voltar para Usuários</NavLink>
+        </div>
+        <div class="col-12 col-md-10 col-lg-8 user-edit-card">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-12 col-lg-6 d-flex justify-content-center img-col">
+                        <img src="Imgs/PagesImages/User/UserEdit/EditUser.png" class="img-edit">
+                    </div>
+                    <div class="col-12 col-lg-6 form-col">
+
+                        <EditForm Model="@user" OnValidSubmit="HandleSubmit">
+                            <DataAnnotationsValidator />
+                            <ValidationSummary />
+
+                            <h3 class="edit-title">Editar Usuário</h3>
+                            <div class="container-fluid">
+                                <div class="row row-form">
+
+                                    <div class="col-12 form-group-edit">
+                                        <label class="form-label-edit">Nome de Usuário</label>
+                                        <InputText class="form-control-edit" @bind-Value="user.Nome" placeholder="Digite o nome de usuário" />
+                                    </div>
+
+                                    <div class="col-12 form-group-edit">
+                                        <label class="form-label-edit">E-mail</label>
+                                        <InputText class="form-control-edit" type="email" @bind-Value="user.Email" placeholder="Digite o email" />
+                                    </div>
+
+                                    <div class="col-12 form-group-edit">
+                                        <label class="form-label-edit">Senha</label>
+                                        <InputText class="form-control-edit" type="password" @bind-Value="user.Password" placeholder="Deixe em branco para não alterar" />
+                                    </div>
+
+                                    <div class="col-12 form-group-edit">
+                                        <label class="form-label-edit">Confirmar Senha</label>
+                                        <InputText class="form-control-edit" type="password" @bind-Value="verifyPassword" placeholder="Confirme a nova senha" />
+                                    </div>
+
+
+                                    <div class="col-12 form-group-edit">
+                                        <label class="form-label-edit">Departamento</label>
+                                        <select class="form-control-edit" @bind="user.Departament">
+                                            <option value="">Selecione o Departamento</option>
+                                            <option value="1">TI</option>
+                                            <option value="2">RH</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="col-12 form-group-edit">
+                                        <label class="form-label-edit">Status</label>
+                                        <select class="form-control-edit" @bind="user.StatusUser">
+                                            <option value="">Selecione o Status</option>
+                                            <option value="1">Ativo</option>
+                                            <option value="2">Inativo</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="col-12 form-group-edit">
+                                        <label class="form-label-edit">Perfil</label>
+                                        <select class="form-control-edit" @bind="user.Profile">
+                                            <option value="">Selecione o Perfil</option>
+                                            <option value="1">Administrador</option>
+                                            <option value="2">Usuário</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="col-12 d-flex justify-content-center mt-3">
+                                        <button type="submit" class="button-edit text-center">
+                                            @if (IsLoading)
+                                            {
+                                                <span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>
+                                                <span>Salvando...</span>
+                                            }
+                                            else
+                                            {
+                                                <span>Salvar</span>
+                                            }
+                                        </button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </EditForm>
+
+                        @if (!string.IsNullOrEmpty(message))
+                        {
+                            <p class="text-center mt-3">@message</p>
+                        }
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    public class UserEditDto
+    {
+        public string Nome { get; set; } = string.Empty;
+        public string Email { get; set; } = string.Empty;
+        public string? Password { get; set; }
+        public int? Departament { get; set; } // Alterado para int?
+        public int? StatusUser { get; set; } // Alterado para int?
+        public int? Profile { get; set; } // Alterado para int?
+    }
+
+    [Parameter] public int Id { get; set; }
+    private UserEditDto user = new();
+    private string verifyPassword = "";
+    private string message = "";
+    private bool IsLoading = false;
+
+    protected override async Task OnInitializedAsync()
+    {
+        IsLoading = true;
+        try
+        {
+            var existingUser = await UserEditService.GetUserByIdAsync(Id);
+            if (existingUser != null)
+            {
+                user = new UserEditDto
+                {
+                    Nome = existingUser.Nome,
+                    Email = existingUser.Email,
+                    Departament = existingUser.Departament,
+                    StatusUser = existingUser.StatusUser,
+                    Profile = existingUser.Profile
+                };
+            }
+            else
+            {
+                message = "Usuário não encontrado.";
+            }
+        }
+        catch (Exception ex)
+        {
+            message = $"Erro ao carregar usuário: {ex.Message}";
+        }
+        finally
+        {
+            IsLoading = false;
+        }
+    }
+
+    private async Task HandleSubmit()
+    {
+        IsLoading = true;
+        message = string.Empty;
+
+        try
+        {
+            if (!string.IsNullOrEmpty(user.Password) && user.Password != verifyPassword)
+            {
+                message = "As senhas não coincidem.";
+                return;
+            }
+
+            var userToUpdate = new UserPostDto
+            {
+                Nome = user.Nome,
+                Email = user.Email,
+                Password = string.IsNullOrEmpty(user.Password) ? null : user.Password,
+                Departament = user.Departament,
+                StatusUser = user.StatusUser,
+                Profile = user.Profile
+            };
+
+            var (success, msg) = await UserEditService.UpdateUserAsync(Id, userToUpdate);
+            message = msg;
+
+            if (success)
+            {
+                await Task.Delay(1000);
+                Nav.NavigateTo("/users");
+            }
+        }
+        catch (Exception ex)
+        {
+            message = $"Erro ao salvar: {ex.Message}";
+        }
+        finally
+        {
+            IsLoading = false;
+        }
+    }
+}

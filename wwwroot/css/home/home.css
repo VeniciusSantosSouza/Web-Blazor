@@ -1,0 +1,189 @@
+﻿/* Garante que o fundo ocupe 100% da tela */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Fundo geral: degradê azul */
+body {
+    background: linear-gradient(135deg, #0047AB 0%, #007bff 100%);
+    background-attachment: fixed; /* Garante que o degradê cubra toda a tela */
+}
+
+/* Faixa azul superior com logo */
+.tab {
+    background-color: #0047AB;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+    position: fixed; /* Fixa a barra no topo */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000; /* Garante que fique acima de outros elementos */
+}
+
+.img-logo {
+    width: 60px;
+}
+
+/* Container principal do login */
+.body-login {
+    min-height: calc(100vh - 80px); /* Ocupa a altura da viewport menos a barra fixa */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0; /* Remove o padding-top desnecessário */
+    margin-top: 80px; /* Desloca o conteúdo para baixo da barra fixa */
+}
+
+/* Card de login (imagem + formulário) */
+.container-login {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.login-card {
+    background-color: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.16);
+    padding: 30px;
+    width: 100%;
+    max-width: 1100px;
+}
+
+/* Coluna da imagem */
+.img-col {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+}
+
+.img-login {
+    max-width: 100%;
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    border-radius: 16px;
+}
+
+/* Coluna do formulário */
+.form-col {
+    padding: 10px 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Título e subtítulo */
+.login-title {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 4px;
+    text-align: left;
+}
+
+.login-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-bottom: 18px;
+}
+
+/* Layout dos campos */
+.row-form {
+    row-gap: 10px;
+}
+
+/* Labels e inputs */
+.form-label {
+    font-weight: 600;
+    color: #475569;
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+}
+
+.form-control {
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    padding: 10px 14px;
+    font-size: 0.95rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .form-control:focus {
+        border-color: #0047AB;
+        box-shadow: 0 0 0 0.15rem rgba(0, 71, 171, 0.20);
+        outline: none;
+    }
+
+/* Mensagens de validação */
+.validation-message {
+    font-size: 0.85rem;
+    color: #dc2626;
+}
+
+/* Botão de login */
+.login-button {
+    margin-top: 10px;
+    padding: 10px 24px;
+    border-radius: 999px;
+    border: none;
+    background-color: #0047AB;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.95rem;
+    box-shadow: 0 4px 10px rgba(0, 71, 171, 0.4);
+    cursor: pointer;
+    min-width: 140px;
+    transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+    .login-button:hover:not(:disabled) {
+        background-color: #003b91;
+        transform: translateY(-1px);
+        box-shadow: 0 6px 14px rgba(0, 71, 171, 0.55);
+    }
+
+    .login-button:disabled {
+        opacity: 0.8;
+        cursor: default;
+    }
+
+/* Responsividade */
+@media (max-width: 991.98px) {
+    .login-card {
+        padding: 22px 20px 26px;
+    }
+
+    .login-title,
+    .login-subtitle {
+        text-align: center;
+    }
+
+    .img-col {
+        margin-bottom: 16px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .tab {
+        padding: 0 18px;
+        height: 72px;
+    }
+
+    .img-logo {
+        width: 52px;
+        height: 52px;
+    }
+
+    .login-card {
+        padding: 18px 16px 22px;
+        border-radius: 14px;
+    }

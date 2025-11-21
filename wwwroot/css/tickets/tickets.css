@@ -1,0 +1,367 @@
+﻿/* Fundo geral */
+body {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' version='1.1' xmlns:xlink='http://www.w3.org/1999/xlink' xmlns:svgjs='http://svgjs.dev/svgjs' width='1440' height='560' preserveAspectRatio='none' viewBox='0 0 1440 560'%3e%3cg mask='url(%26quot%3b%23SvgjsMask1002%26quot%3b)' fill='none'%3e%3crect width='1440' height='560' x='0' y='0' fill='url(%26quot%3b%23SvgjsLinearGradient1003%26quot%3b)'%3e%3c/rect%3e%3cpath d='M1440 0L1012.4200000000001 0L1440 121.86z' fill='rgba(255%2c 255%2c 255%2c .1)'%3e%3c/path%3e%3cpath d='M1012.4200000000001 0L1440 121.86L1440 183.09L843.7800000000001 0z' fill='rgba(255%2c 255%2c 255%2c .075)'%3e%3c/path%3e%3cpath d='M843.78 0L1440 183.09L1440 388.55L344.5 0z' fill='rgba(255%2c 255%2c 255%2c .05)'%3e%3c/path%3e%3cpath d='M344.5 0L1440 388.55L1440 510.18L232.51999999999998 0z' fill='rgba(255%2c 255%2c 255%2c .025)'%3e%3c/path%3e%3cpath d='M0 560L415.31 560L0 493.05z' fill='rgba(0%2c 0%2c 0%2c .1)'%3e%3c/path%3e%3cpath d='M0 493.05L415.31 560L813.48 560L0 355.11z' fill='rgba(0%2c 0%2c 0%2c .075)'%3e%3c/path%3e%3cpath d='M0 355.11L813.48 560L924.34 560L0 186.68z' fill='rgba(0%2c 0%2c 0%2c .05)'%3e%3c/path%3e%3cpath d='M0 186.68L924.34 560L1285.0700000000002 560L0 147.38z' fill='rgba(0%2c 0%2c 0%2c .025)'%3e%3c/path%3e%3c/g%3e%3cdefs%3e%3cmask id='SvgjsMask1002'%3e%3crect width='1440' height='560' fill='white'%3e%3c/rect%3e%3c/mask%3e%3clinearGradient x1='15.28%25' y1='-39.29%25' x2='84.72%25' y2='139.29%25' gradientUnits='userSpaceOnUse' id='SvgjsLinearGradient1003'%3e%3cstop stop-color='%230e2a47' offset='0'%3e%3c/stop%3e%3cstop stop-color='rgba(104%2c 154%2c 218%2c 1)' offset='1'%3e%3c/stop%3e%3c/linearGradient%3e%3c/defs%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Layout principal */
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+    backdrop-filter: blur(2px);
+}
+
+/* SIDEBAR (mesmo estilo da tela de usuários) */
+.sidebar {
+    width: 260px;
+    background: linear-gradient(180deg, #0047AB 0%, #0e2a47 100%);
+    color: #ffffff;
+    padding: 20px 18px;
+    box-shadow: 4px 0 18px rgba(0, 0, 0, 0.25);
+    z-index: 2;
+}
+
+.sidebar-header {
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+}
+
+.sidebar-logo {
+    width: 48px;
+    height: 48px;
+    margin-right: 10px;
+}
+
+.sidebar-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+.sidebar-nav {
+    margin-top: 10px;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    padding: 10px 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #e0e7ff;
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+    transition: background-color 0.2s ease, transform 0.1s ease, color 0.2s ease;
+}
+
+.sidebar-link-text {
+    margin-left: 4px;
+}
+
+.sidebar-link:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    transform: translateX(2px);
+    color: #ffffff;
+}
+
+.sidebar-link.active {
+    background-color: rgba(255, 255, 255, 0.22);
+    color: #ffffff;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    font-size: 0.75rem;
+    color: #cbd5ff;
+    opacity: 0.8;
+}
+
+.sidebar-footer-text {
+    display: block;
+}
+
+/* Área principal */
+.main {
+    flex: 1;
+    background-color: #f5f7fb;
+    display: flex;
+    flex-direction: column;
+}
+
+/* TOPBAR */
+.topbar {
+    padding: 18px 30px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.topbar-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #0f172a;
+    margin-bottom: 2px;
+}
+
+.topbar-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+
+/* Botões topo */
+.btn-primary,
+.btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    padding: 8px 16px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, transform 0.1s ease;
+    font-size: 0.9rem;
+}
+
+.btn-primary {
+    background-color: #0047AB;
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 71, 171, 0.35);
+}
+
+    .btn-primary:hover {
+        background-color: #003b91;
+        color: #ffffff;
+        box-shadow: 0 6px 14px rgba(0, 71, 171, 0.45);
+        transform: translateY(-1px);
+    }
+
+.btn-ghost {
+    background-color: transparent;
+    color: #0047AB;
+    border: 1px solid #0047AB;
+}
+
+    .btn-ghost:hover {
+        background-color: rgba(0, 71, 171, 0.06);
+        color: #003b91;
+    }
+
+/* Conteúdo */
+.content {
+    padding: 26px 32px 40px;
+}
+
+.section-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #0f172a;
+    margin-bottom: 4px;
+}
+
+.section-subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin: 0;
+}
+
+/* Listagem de tickets */
+.tickets-section {
+    margin-top: 24px;
+}
+
+.tickets-grid {
+    margin-top: 4px;
+}
+
+/* Card de ticket */
+.ticket-card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 16px 16px 14px;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+    .ticket-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 26px rgba(15, 23, 42, 0.16);
+    }
+
+.ticket-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #0047AB;
+    margin-bottom: 2px;
+}
+
+/* Status */
+.ticket-status.badge {
+    font-size: 0.7rem;
+    padding: 4px 8px;
+    border-radius: 999px;
+}
+
+.badge-priority-low {
+    background-color: #28a745;
+    color: white;
+}
+/* Baixa */
+.badge-priority-medium {
+    background-color: #ffc107;
+    color: black;
+}
+/* Média */
+.badge-priority-high {
+    background-color: #dc3545;
+    color: white;
+}
+/* Alta */
+.badge-priority-default {
+    background-color: #6c757d;
+    color: white;
+}
+/* Desconhecida */
+
+
+/* Corpo do card */
+.ticket-card-body p {
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+    color: #111827;
+}
+
+/* Rodapé do card */
+.ticket-card-footer {
+    margin-top: 10px;
+}
+
+/* Botões do card */
+.btn-card-edit,
+.btn-card-delete {
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 0.85rem;
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.1s ease, color 0.2s ease;
+}
+
+.btn-card-edit {
+    background-color: #0047AB;
+    color: #ffffff;
+}
+
+    .btn-card-edit:hover {
+        background-color: #003b91;
+        color: #ffffff;
+        box-shadow: 0 3px 8px rgba(0, 71, 171, 0.45);
+        transform: translateY(-1px);
+    }
+
+.btn-card-delete {
+    background-color: #dc2626;
+    color: #ffffff;
+}
+
+    .btn-card-delete:hover {
+        background-color: #b91c1c;
+        color: #ffffff;
+        box-shadow: 0 3px 8px rgba(220, 38, 38, 0.45);
+        transform: translateY(-1px);
+    }
+
+/* Estados */
+.state-message {
+    padding: 26px 10px;
+}
+
+.notickets {
+    margin-bottom: 12px;
+    color: #64748b;
+}
+
+.notfound-img {
+    max-width: 260px;
+    width: 100%;
+    height: auto;
+}
+
+/* Responsividade */
+@media (max-width: 991.98px) {
+    .sidebar {
+        width: 220px;
+        padding: 16px 14px;
+    }
+
+    .topbar {
+        padding: 14px 18px;
+    }
+
+    .content {
+        padding: 20px 18px 30px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        flex-direction: row;
+        align-items: center;
+        padding: 10px 14px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .sidebar-header {
+        margin-bottom: 0;
+        margin-right: 12px;
+    }
+
+    .sidebar-title {
+        display: none;
+    }
+
+    .sidebar-nav {
+        display: flex;
+        flex-direction: row;
+        margin-top: 0;
+        gap: 4px;
+    }
+
+    .sidebar-link {
+        padding: 8px 10px;
+        margin-bottom: 0;
+        font-size: 0.8rem;
+    }
+
+    .sidebar-footer {
+        display: none;
+    }
+
+    .content {
+        padding: 16px 14px 24px;
+    }
+
+    .ticket-card {
+        padding: 14px 12px 12px;
+    }
+}

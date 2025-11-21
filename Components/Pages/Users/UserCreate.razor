@@ -1,0 +1,188 @@
+﻿@page "/usercreate"
+@using Tickets.Web.Models.Dto
+@using Tickets.Web.Services
+@inject Tickets.Web.Services.UserCreateService UserCreateService
+@inject NavigationManager Nav
+@inject DepartamentService DepartamentService
+@inject ProfileService ProfileService
+
+<link href="css/users/userCreate.css" rel="stylesheet" />
+
+<div class="container-fluid body-create">
+    <div class="row">
+        <!-- Faixa azul superior -->
+        <div class="col-12 tab">
+            <img src="Imgs/Logo/Logolmg.png" class="img-logo" alt="Logo" />
+        </div>
+
+        <!-- Botão voltar -->
+        <div class="col-12 d-flex justify-content-center">
+            <NavLink href="/users" class="button-back text-center">
+                <i class="bi bi-arrow-left me-1"></i> Voltar para Usuários
+            </NavLink>
+        </div>
+
+        <!-- Card principal -->
+        <div class="col-12 content">
+            <div class="create-card mx-auto">
+                <div class="row g-3">
+                    <!-- Imagem -->
+                    <div class="col-12 col-lg-6 img-col">
+                        <img src="Imgs/PagesImages/User/UserCreate/NewUser.png"
+                             class="img-new"
+                             alt="Ilustração de novo usuário" />
+                    </div>
+
+                    <!-- Formulário -->
+                    <div class="col-12 col-lg-6 form-col">
+                        <h2 class="create-title">Novo Usuário</h2>
+                        <p class="create-subtitle">
+                            Preencha os campos abaixo para cadastrar um novo usuário no sistema.
+                        </p>
+
+                        <EditForm Model="@user" OnValidSubmit="HandleSubmit">
+                            <DataAnnotationsValidator />
+                            <ValidationSummary class="mb-2 text-danger" />
+
+                            <div class="container-fluid px-0">
+                                <div class="row row-form">
+
+                                    <!-- Username -->
+                                    <div class="col-12">
+                                        <label class="form-label">Nome de Usuário</label>
+                                        <InputText class="form-control"
+                                                   @bind-Value="user.Nome"
+                                                   placeholder="Digite o nome de usuário" />
+                                        <ValidationMessage For="@(() => user.Nome)" class="text-danger" />
+                                    </div>
+
+                                    <!-- Email -->
+                                    <div class="col-12">
+                                        <label class="form-label">Email</label>
+                                        <InputText class="form-control"
+                                                   type="email"
+                                                   @bind-Value="user.Email"
+                                                   placeholder="Digite o email" />
+                                        <ValidationMessage For="@(() => user.Email)" class="text-danger" />
+                                    </div>
+
+                                    <!-- Password -->
+                                    <div class="col-12">
+                                        <label class="form-label">Senha</label>
+                                        <InputText class="form-control"
+                                                   type="password"
+                                                   @bind-Value="user.Password"
+                                                   placeholder="Digite a senha" />
+                                        <ValidationMessage For="@(() => user.Password)" class="text-danger" />
+                                    </div>
+
+                                    <!-- Verify Password -->
+                                    <div class="col-12">
+                                        <label class="form-label">Confirmar Senha</label>
+                                        <InputText class="form-control"
+                                                   type="password"
+                                                   @bind-Value="verifyPassword"
+                                                   placeholder="Repita a senha" />
+                                    </div>
+
+                                    <!-- Departamento -->
+                                    <div class="col-12">
+                                        <label class="form-label">Departamento</label>
+                                        <InputSelect class="form-select" @bind-Value="user.Departament">
+                                            <option value="">Selecione um departamento</option>
+                                            @foreach (var dept in departaments)
+                                            {
+                                                <option value="@dept.Id">
+                                                    @dept.Name (@(dept.AccepTicket ? "Aceita Chamado" : "Não Aceita"))
+                                                </option>
+                                            }
+                                        </InputSelect>
+                                        <ValidationMessage For="@(() => user.Departament)" class="text-danger" />
+                                    </div>
+
+                                    <!-- Status -->
+                                    <div class="col-12">
+                                        <label class="form-label">Status</label>
+                                        <InputSelect class="form-select" @bind-Value="user.StatusUser">
+                                            <option value="">Selecione o status</option>
+                                            <option value="1">Ativo</option>
+                                            <option value="2">Inativo</option>
+                                        </InputSelect>
+                                        <ValidationMessage For="@(() => user.StatusUser)" class="text-danger" />
+                                    </div>
+
+                                    <!-- Profile -->
+                                    <div class="col-12">
+                                        <label class="form-label">Perfil</label>
+                                        <InputSelect class="form-select" @bind-Value="user.Profile">
+                                            <option value="">Selecione um perfil</option>
+                                            @foreach (var p in profiles)
+                                            {
+                                                <option value="@p.Id">@p.Desc</option>
+                                            }
+                                        </InputSelect>
+                                        <ValidationMessage For="@(() => user.Profile)" class="text-danger" />
+                                    </div>
+
+                                    <!-- Botão -->
+                                    <div class="col-12 d-flex justify-content-center">
+                                        <button type="submit" class="button-create text-center">
+                                            Criar Usuário
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </EditForm>
+
+                        @if (!string.IsNullOrEmpty(message))
+                        {
+                            <div class="feedback-message">
+                                <div class="alert @(isSuccess ? "alert-success" : "alert-danger") text-center" role="alert">
+                                    @message
+                                </div>
+                            </div>
+                        }
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    private UserPostDto user = new();
+    private string verifyPassword = "";
+    private string message = string.Empty;
+    private bool isSuccess = false;
+
+    private List<DepartamentDto> departaments = new();
+    private List<ProfileDto> profiles = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        departaments = await DepartamentService.GetDepartamentsAsync();
+        profiles = await ProfileService.GetProfilesAsync();
+    }
+
+    private async Task HandleSubmit()
+    {
+        isSuccess = false;
+
+        if (user.Password != verifyPassword)
+        {
+            message = "As senhas não coincidem.";
+            return;
+        }
+
+        var (success, msg) = await UserCreateService.CreateUserAsync(user);
+        message = msg;
+        isSuccess = success;
+
+        if (success)
+        {
+            await Task.Delay(1000);
+            Nav.NavigateTo("/users");
+        }
+    }
+}

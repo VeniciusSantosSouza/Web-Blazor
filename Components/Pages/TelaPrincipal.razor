@@ -1,0 +1,130 @@
+﻿@page "/telaPrincipal"
+
+@using System
+@using Tickets.Web.Services
+@inject NavigationManager NavigationManager
+@inject CurrentUserState CurrentUserState
+
+<link href="css/home/telaprincipal.css" rel="stylesheet" />
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar d-flex flex-column">
+
+        <div class="sidebar-header d-flex align-items-center">
+            <img src="Imgs/Logo/Logolmg.png" class="sidebar-logo" alt="Logo do sistema" />
+            <span class="sidebar-title">HelpMind</span>
+        </div>
+
+        <nav class="sidebar-nav flex-grow-1">
+            <NavLink href="/telaPrincipal" Match="NavLinkMatch.All" class="sidebar-link">
+                <span class="sidebar-link-text">Início</span>
+            </NavLink>
+
+            <NavLink href="/users" class="sidebar-link">
+                <span class="sidebar-link-text">Usuários</span>
+            </NavLink>
+
+            @* ATENÇÃO: ajuste a rota conforme a sua página de chamados: /calls ou /chamados *@
+            <NavLink href="/calls" class="sidebar-link">
+                <span class="sidebar-link-text">Chamados</span>
+            </NavLink>
+        </nav>
+
+        <div class="sidebar-footer">
+            <span class="sidebar-footer-text">v1.0.0</span>
+        </div>
+    </aside>
+
+    <!-- ÁREA PRINCIPAL -->
+    <div class="main">
+
+        <!-- TOPBAR -->
+        <header class="topbar d-flex justify-content-between align-items-center">
+            <div>
+                <h1 class="topbar-title">Dashboard</h1>
+                <p class="topbar-subtitle">Visão geral do sistema e atalhos rápidos.</p>
+            </div>
+
+            <div class="topbar-user d-flex align-items-center">
+                <div class="topbar-user-avatar">@UserInitials</div>
+                <div class="topbar-user-info">
+                    <span class="topbar-user-name">@UserName</span>
+                    <span class="topbar-user-role">@UserRole</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- CONTEÚDO -->
+        <main class="content">
+
+            <section class="content-header text-center">
+                <h2 class="titulo-principal">O que você deseja gerenciar?</h2>
+                <p class="subtitulo-principal">
+                    Selecione uma das opções abaixo para acessar o módulo desejado.
+                </p>
+            </section>
+
+            <section class="quick-actions d-flex flex-wrap justify-content-center">
+                <!-- CARD USUÁRIOS -->
+                <NavLink href="/users" class="button-card">
+                    <div class="card-content">
+                        <img src="Imgs/PagesImages/Home/users.png" class="card-img" alt="Gerenciar usuários">
+                        <h3 class="card-title">Usuários</h3>
+                        <p class="card-text">
+                            Cadastre, visualize e gerencie os usuários do sistema.
+                        </p>
+                    </div>
+                </NavLink>
+
+                <!-- CARD CHAMADOS -->
+                <NavLink href="/calls" class="button-card">
+                    <div class="card-content">
+                        <img src="Imgs/PagesImages/Home/chamados.png" class="card-img" alt="Gerenciar chamados">
+                        <h3 class="card-title">Chamados</h3>
+                        <p class="card-text">
+                            Acompanhe, abra e gerencie os chamados de suporte.
+                        </p>
+                    </div>
+                </NavLink>
+            </section>
+
+        </main>
+    </div>
+</div>
+
+@code {
+    void NavigateTo(string url) => NavigationManager.NavigateTo(url);
+
+    // Nome do usuário logado (fallback caso não tenha nada no estado)
+    private string UserName =>
+        string.IsNullOrWhiteSpace(CurrentUserState.UserName)
+            ? "Usuário"
+            : CurrentUserState.UserName;
+
+    // Papel / perfil / sistema (fallback se não tiver definido)
+    private string UserRole =>
+        string.IsNullOrWhiteSpace(CurrentUserState.Role)
+            ? "HelpMind"
+            : CurrentUserState.Role;
+
+    // Gera iniciais (ex: "Administrador do Sistema" -> "AS")
+    private string UserInitials => GetInitials(UserName);
+
+    private static string GetInitials(string name)
+    {
+        if (string.IsNullOrWhiteSpace(name))
+            return "U";
+
+        var parts = name.Trim().Split(' ', StringSplitOptions.RemoveEmptyEntries);
+
+        if (parts.Length == 1)
+        {
+            var part = parts[0];
+            return part.Substring(0, Math.Min(2, part.Length)).ToUpperInvariant();
+        }
+
+        return (parts[0][0].ToString() + parts[^1][0].ToString()).ToUpperInvariant();
+    }
+}

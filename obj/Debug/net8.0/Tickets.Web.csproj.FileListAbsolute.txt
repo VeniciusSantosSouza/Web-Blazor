@@ -1,0 +1,184 @@
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.AssemblyInfoInputs.cache
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.AssemblyInfo.cs
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.csproj.CoreCompileInputs.cache
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\gabri\source\repos\PIMTicketManager\Web\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\gabri\source\repos\PIMTicketManager\Web\bin\Debug\net8.0\appsettings.json
+C:\Users\gabri\source\repos\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.staticwebassets.runtime.json
+C:\Users\gabri\source\repos\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.staticwebassets.endpoints.json
+C:\Users\gabri\source\repos\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.exe
+C:\Users\gabri\source\repos\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.deps.json
+C:\Users\gabri\source\repos\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.runtimeconfig.json
+C:\Users\gabri\source\repos\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.dll
+C:\Users\gabri\source\repos\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.pdb
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\scopedcss\bundle\Tickets.Web.styles.css
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\scopedcss\projectbundle\Tickets.Web.bundle.scp.css
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.dll
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\refint\Tickets.Web.dll
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.pdb
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.genruntimeconfig.cache
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\ref\Tickets.Web.dll
+C:\Users\gabri\source\repos\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\bin\Debug\net8.0\appsettings.json
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.staticwebassets.runtime.json
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.staticwebassets.endpoints.json
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.exe
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.deps.json
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.runtimeconfig.json
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.dll
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.pdb
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.AssemblyInfo.cs
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\scopedcss\bundle\Tickets.Web.styles.css
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\scopedcss\projectbundle\Tickets.Web.bundle.scp.css
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.dll
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\refint\Tickets.Web.dll
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.pdb
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.genruntimeconfig.cache
+C:\Users\Admin\Downloads\PIMTicketManager (3)\PIMTicketManager\Web\obj\Debug\net8.0\ref\Tickets.Web.dll
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\bin\Debug\net8.0\appsettings.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.staticwebassets.runtime.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.staticwebassets.endpoints.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.exe
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.deps.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.runtimeconfig.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.dll
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.pdb
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.AssemblyInfoInputs.cache
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.AssemblyInfo.cs
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.csproj.CoreCompileInputs.cache
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\scopedcss\bundle\Tickets.Web.styles.css
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\scopedcss\projectbundle\Tickets.Web.bundle.scp.css
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.dll
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\refint\Tickets.Web.dll
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.pdb
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.genruntimeconfig.cache
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager\Web\obj\Debug\net8.0\ref\Tickets.Web.dll
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\bin\Debug\net8.0\appsettings.json
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\bin\Debug\net8.0\Tickets.Web.staticwebassets.runtime.json
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\bin\Debug\net8.0\Tickets.Web.staticwebassets.endpoints.json
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\bin\Debug\net8.0\Tickets.Web.exe
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\bin\Debug\net8.0\Tickets.Web.deps.json
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\bin\Debug\net8.0\Tickets.Web.runtimeconfig.json
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\bin\Debug\net8.0\Tickets.Web.dll
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\bin\Debug\net8.0\Tickets.Web.pdb
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\Tickets.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\Tickets.Web.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\Tickets.Web.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\Tickets.Web.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\Tickets.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\scopedcss\bundle\Tickets.Web.styles.css
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\scopedcss\projectbundle\Tickets.Web.bundle.scp.css
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\Tickets.Web.dll
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\refint\Tickets.Web.dll
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\Tickets.Web.pdb
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\Tickets.Web.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Pim Final\PIMTicketManager01\Web\obj\Debug\net8.0\ref\Tickets.Web.dll
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\bin\Debug\net8.0\appsettings.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\bin\Debug\net8.0\Tickets.Web.staticwebassets.runtime.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\bin\Debug\net8.0\Tickets.Web.staticwebassets.endpoints.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\bin\Debug\net8.0\Tickets.Web.exe
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\bin\Debug\net8.0\Tickets.Web.deps.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\bin\Debug\net8.0\Tickets.Web.runtimeconfig.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\bin\Debug\net8.0\Tickets.Web.dll
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\bin\Debug\net8.0\Tickets.Web.pdb
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\Tickets.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\Tickets.Web.AssemblyInfoInputs.cache
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\Tickets.Web.AssemblyInfo.cs
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\Tickets.Web.csproj.CoreCompileInputs.cache
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\Tickets.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\scopedcss\bundle\Tickets.Web.styles.css
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\scopedcss\projectbundle\Tickets.Web.bundle.scp.css
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\Tickets.Web.dll
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\refint\Tickets.Web.dll
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\Tickets.Web.pdb
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\Tickets.Web.genruntimeconfig.cache
+C:\Users\diego\OneDrive\Desktop\PIMTicketManager01\Web\obj\Debug\net8.0\ref\Tickets.Web.dll
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\bin\Debug\net8.0\appsettings.json
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.staticwebassets.runtime.json
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.staticwebassets.endpoints.json
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.exe
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.deps.json
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.runtimeconfig.json
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.dll
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\bin\Debug\net8.0\Tickets.Web.pdb
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.AssemblyInfo.cs
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\scopedcss\bundle\Tickets.Web.styles.css
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\scopedcss\projectbundle\Tickets.Web.bundle.scp.css
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.dll
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\refint\Tickets.Web.dll
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.pdb
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\Tickets.Web.genruntimeconfig.cache
+C:\Users\Admin\Desktop\1\PIMTicketManager\Web\obj\Debug\net8.0\ref\Tickets.Web.dll

@@ -1,0 +1,15 @@
+wwwroot\app.css
+wwwroot\css\home\home.css
+wwwroot\css\home\telaprincipal.css
+wwwroot\css\tickets\ticketEdit.css
+wwwroot\css\tickets\tickets.css
+wwwroot\css\users\userCreate.css
+wwwroot\css\users\userEdit.css
+wwwroot\css\users\users.css
+wwwroot\Imgs\Logo\Logolmg.png
+wwwroot\Imgs\PagesImages\Home\chamados.png
+wwwroot\Imgs\PagesImages\Home\LoginImg.png
+wwwroot\Imgs\PagesImages\Home\users.png
+wwwroot\Imgs\PagesImages\User\UserCreate\NewUser.png
+wwwroot\Imgs\PagesImages\User\UserEdit\EditUser.png
+wwwroot\Imgs\PagesImages\User\Users\not-found.png

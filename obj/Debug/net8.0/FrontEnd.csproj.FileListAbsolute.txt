@@ -1,0 +1,6 @@
+C:\Users\joseg\OneDrive\Desktop\PIMTicketManager\TicketManagerFrontEnd\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\joseg\OneDrive\Desktop\PIMTicketManager\TicketManagerFrontEnd\obj\Debug\net8.0\FrontEnd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joseg\OneDrive\Desktop\PIMTicketManager\TicketManagerFrontEnd\obj\Debug\net8.0\FrontEnd.AssemblyInfoInputs.cache
+C:\Users\joseg\OneDrive\Desktop\PIMTicketManager\TicketManagerFrontEnd\obj\Debug\net8.0\FrontEnd.AssemblyInfo.cs
+C:\Users\joseg\OneDrive\Desktop\PIMTicketManager\TicketManagerFrontEnd\obj\Debug\net8.0\FrontEnd.csproj.CoreCompileInputs.cache
+C:\Users\joseg\OneDrive\Desktop\PIMTicketManager\TicketManagerFrontEnd\obj\Debug\net8.0\FrontEnd.MvcApplicationPartsAssemblyInfo.cache

@@ -1,0 +1,199 @@
+﻿@page "/chamados"
+@inject Tickets.Web.Services.TicketListService TicketListService
+@using Tickets.Web.Models.Dto
+
+<link href="css/tickets/tickets.css?v=2" rel="stylesheet" />
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar d-flex flex-column">
+
+        <div class="sidebar-header d-flex align-items-center">
+            <img src="Imgs/Logo/Logolmg.png" class="sidebar-logo" alt="Logo do sistema" />
+            <span class="sidebar-title">HelpMind</span>
+        </div>
+
+        <nav class="sidebar-nav flex-grow-1">
+            <NavLink href="/telaPrincipal" class="sidebar-link">
+                <span class="sidebar-link-text">Início</span>
+            </NavLink>
+
+            <NavLink href="/users" class="sidebar-link">
+                <span class="sidebar-link-text">Usuários</span>
+            </NavLink>
+
+            <NavLink href="/chamados" Match="NavLinkMatch.All" class="sidebar-link">
+                <span class="sidebar-link-text">Chamados</span>
+            </NavLink>
+        </nav>
+
+        <div class="sidebar-footer">
+            <span class="sidebar-footer-text">v1.0.0</span>
+        </div>
+    </aside>
+
+    <!-- ÁREA PRINCIPAL -->
+    <div class="main">
+
+        <!-- TOPBAR -->
+        <header class="topbar d-flex justify-content-between align-items-center">
+            <div>
+                <h1 class="topbar-title">Chamados</h1>
+                <p class="topbar-subtitle">Visualize, edite e gerencie os tickets do sistema.</p>
+            </div>
+
+            <div class="topbar-actions d-flex align-items-center gap-2">
+                <NavLink href="/telaPrincipal" class="btn-ghost">
+                    <i class="bi bi-house-door me-1"></i> Home
+                </NavLink>
+                <NavLink href="/ticketcreate" class="btn-primary">
+                    <i class="bi bi-plus-lg me-1"></i> New Ticket
+                </NavLink>
+            </div>
+        </header>
+
+        <!-- CONTEÚDO -->
+        <main class="content">
+
+            <section class="content-header">
+                <h2 class="section-title">Lista de chamados</h2>
+                <p class="section-subtitle">
+                    Acompanhe os tickets abertos, atualize informações ou exclua chamados finalizados.
+                </p>
+            </section>
+
+            <section class="tickets-section">
+                @if (tickets == null)
+                {
+                    <div class="state-message text-center">
+                        <div class="spinner-border text-primary mb-2" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <p>Loading tickets...</p>
+                    </div>
+                }
+                else if (!tickets.Any())
+                {
+                    <div class="state-message text-center">
+                        <h5 class="notickets">No tickets found.</h5>
+                        <img src="Imgs/PagesImages/Tickets/not-found.png" class="notfound-img" alt="No tickets" />
+                    </div>
+                }
+                else
+                {
+                    <div class="row g-3 tickets-grid">
+                        @foreach (var ticket in tickets)
+                        {
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="ticket-card">
+
+                                    <div class="ticket-card-header d-flex justify-content-between align-items-start">
+                                        <div>
+                                            <h5 class="ticket-title">Ticket #@ticket.Id</h5>
+                                            <span class="ticket-status badge @(
+                                                  ticket.StatusDesc == "Open" ? "badge-open" :
+                                                  ticket.StatusDesc == "In Progress" ? "badge-progress" :
+                                                  "badge-closed")">
+                                        @ticket.StatusDesc
+                                    </span>
+                                </div>
+                            </div>
+
+                                    <div class="ticket-card-body">
+                                        <p><strong>User:</strong> @ticket.UserName</p>
+                                        <p><strong>Department:</strong> @ticket.DepartamentName</p>
+                                        <p><strong>Category:</strong> @ticket.CategoryName</p>
+
+                                        <p>
+                                            <strong>Priority:</strong>
+                                            <span class="badge @(GetPriorityClass(ticket.PriorityLevel))">
+                                                @GetPriorityName(ticket.PriorityLevel)
+                                            </span>
+                                        </p>
+
+@*                                         <p>
+                                            <strong>Status:</strong>
+                                            <span class="badge @(GetStatusClass(ticket.Status))">
+                                                @ticket.Status
+                                            </span>
+                                        </p> *@
+
+                                        <p><strong>Description:</strong> @ticket.Desc</p>
+                                        <p>
+                                            <strong>Opened:</strong> @ticket.OpenDateTime.ToString("dd/MM/yyyy HH:mm")
+                                        </p>
+                                    </div>
+
+                                    <div class="ticket-card-footer d-flex justify-content-between">
+                                        <NavLink href="@($"/ticketedit/{ticket.Id}")" class="btn-card-edit">
+                                            <i class="bi bi-pencil-square me-1"></i> Edit
+                                        </NavLink>
+
+                                        <button class="btn-card-delete"
+                                                type="button"
+                                                @onclick="() => DeleteTicket(ticket.Id)">
+                                            <i class="bi bi-trash me-1"></i> Delete
+                                        </button>
+                                    </div>
+
+                                </div>
+                            </div>
+                                        }
+                    </div>
+                }
+            </section>
+
+        </main>
+    </div>
+</div>
+
+@code {
+    private List<TicketListDto> tickets;
+
+    protected override async Task OnInitializedAsync()
+    {
+        tickets = await TicketListService.GetAllTicketsAsync();
+    }
+
+    private async Task DeleteTicket(int id)
+    {
+        var ticketToDelete = tickets.FirstOrDefault(t => t.Id == id);
+        if (ticketToDelete != null)
+        {
+            var deleted = await TicketListService.DeleteTicketAsync(id);
+            if (deleted)
+            {
+                tickets.Remove(ticketToDelete);
+                StateHasChanged();
+            }
+        }
+    }
+
+    // 🔹 Método para retornar nome da prioridade
+    private string GetPriorityName(int level) => level switch
+    {
+        1 => "Baixa",
+        2 => "Média",
+        3 => "Alta",
+        _ => "Desconhecida"
+    };
+
+    // 🔹 Método para definir classe CSS da prioridade
+    private string GetPriorityClass(int level) => level switch
+    {
+        1 => "badge-priority-low",
+        2 => "badge-priority-medium",
+        3 => "badge-priority-high",
+        _ => "badge-priority-default"
+    };
+
+    // 🔹 Método para definir classe CSS do status
+    private string GetStatusClass(string status) => status switch
+    {
+        "Open" => "badge-open",
+        "In Progress" => "badge-progress",
+        "Closed" => "badge-closed",
+        _ => "badge-secondary"
+    };
+}

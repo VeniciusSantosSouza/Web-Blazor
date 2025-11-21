@@ -1,0 +1,148 @@
+﻿@page "/"
+@using Tickets.Web.Services
+@using static Tickets.Web.Models.ApiModels
+@using System.ComponentModel.DataAnnotations
+@inject IUserService UserService
+@inject NavigationManager Navigation
+@inject CurrentUserState CurrentUserState
+
+<PageTitle>Login</PageTitle>
+<link href="css/home/home.css" rel="stylesheet" />
+
+<div class="tab">
+    <img src="Imgs/Logo/Logolmg.png" class="img-logo" alt="Logo" />
+</div>
+
+<div class="container-fluid body-login">
+    <div class="row">
+        <!-- Card login -->
+        <div class="col-12 container-login">
+            <div class="login-card mx-auto">
+                <div class="row g-3">
+                    <!-- Imagem -->
+                    <div class="col-12 col-lg-6 img-col">
+                        <img src="Imgs/PagesImages/Home/LoginImg.png"
+                             class="img-login"
+                             alt="Login illustration" />
+                    </div>
+
+                    <!-- Formulário -->
+                    <div class="col-12 col-lg-6 form-col">
+                        <h2 class="login-title">Faça login para continuar</h2>
+                        <p class="login-subtitle">
+                            Acesse o painel para gerenciar usuários e chamados do sistema.
+                        </p>
+
+                        <EditForm Model="@LoginData" OnValidSubmit="@HandleLogin">
+                            <DataAnnotationsValidator />
+
+                            <div class="container px-0">
+                                <div class="row row-form">
+                                    @* Mensagem de erro geral *@
+                                    @if (!string.IsNullOrEmpty(ErrorMessage))
+                                    {
+                                        <div class="col-12 mb-2">
+                                            <div class="alert alert-danger" role="alert">
+                                                @ErrorMessage
+                                            </div>
+                                        </div>
+                                    }
+
+                                    @* Email *@
+                                    <div class="col-12">
+                                        <label class="form-label">Email</label>
+                                        <InputText @bind-Value="LoginData.Email"
+                                                   class="form-control"
+                                                   type="email"
+                                                   placeholder="Digite seu email" />
+                                        <ValidationMessage For="@(() => LoginData.Email)" class="validation-message" />
+                                    </div>
+
+                                    @* Senha *@
+                                    <div class="col-12">
+                                        <label class="form-label">Senha</label>
+                                        <InputText @bind-Value="LoginData.Password"
+                                                   class="form-control"
+                                                   type="password"
+                                                   placeholder="Digite sua senha" />
+                                        <ValidationMessage For="@(() => LoginData.Password)" class="validation-message" />
+                                    </div>
+
+                                    @* Botão *@
+                                    <div class="col-12 d-flex justify-content-center mt-2">
+                                        <button type="submit"
+                                                class="login-button text-center"
+                                                disabled="@IsLoading">
+                                            @if (IsLoading)
+                                            {
+                                                <span class="spinner-border spinner-border-sm me-2"
+                                                      role="status"
+                                                      aria-hidden="true"></span>
+                                                <span>Logando...</span>
+                                            }
+                                            else
+                                            {
+                                                <span>Login</span>
+                                            }
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </EditForm>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    private class LoginInputModel
+    {
+        [Required(ErrorMessage = "O Email é obrigatório.")]
+        [EmailAddress(ErrorMessage = "O formato do Email é inválido.")]
+        public string Email { get; set; } = string.Empty;
+
+        [Required(ErrorMessage = "A Senha é obrigatória.")]
+        public string Password { get; set; } = string.Empty;
+    }
+
+    private LoginInputModel LoginData { get; set; } = new();
+    private bool IsLoading { get; set; } = false;
+    private string ErrorMessage { get; set; } = string.Empty;
+
+    private async Task HandleLogin()
+    {
+        ErrorMessage = string.Empty;
+        IsLoading = true;
+
+        try
+        {
+            var email = LoginData.Email?.Trim().ToLowerInvariant();
+            var password = LoginData.Password?.Trim();
+
+            LoginResponse result = await UserService.Login(email, password);
+
+            if (result.Success == true)
+            {
+                // Por enquanto usamos o próprio email como “nome” e HelpMind como papel
+                CurrentUserState.SetUser(email, "HelpMind");
+
+                // Redireciona para a tela principal
+                Navigation.NavigateTo("/telaPrincipal", forceLoad: true);
+            }
+            else
+            {
+                ErrorMessage = result.Message ?? "Não foi possível realizar o login.";
+            }
+        }
+        catch
+        {
+            ErrorMessage = "Ocorreu um erro inesperado. Tente novamente em alguns instantes.";
+        }
+        finally
+        {
+            IsLoading = false;
+        }
+    }
+}

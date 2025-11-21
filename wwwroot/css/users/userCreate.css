@@ -1,0 +1,200 @@
+﻿/* ===== Fundo e estrutura geral da página de criação ===== */
+
+/* Container principal da página de criação */
+.body-create {
+    /* fundo claro, igual ao login */
+    background-color: #f5f7fb;
+    min-height: calc(100vh - 80px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    /* menos espaço “sobrando” */
+    padding: 24px 16px 40px;
+    width: 100%;
+}
+
+/* Faixa superior */
+.tab {
+    background-color: #0047AB;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.img-logo {
+    width: 60px;
+}
+
+/* ===== Cabeçalho da página (botão voltar) ===== */
+
+/* Botão voltar */
+.button-back {
+    margin-bottom: 20px;
+    padding: 8px 22px;
+    border-radius: 20px;
+    border: 1px solid #0047AB;
+    background: #ffffff;
+    color: #0047AB;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: 0.2s;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+    .button-back:hover {
+        background: #e9f0ff;
+    }
+
+/* ===== Card principal (imagem + formulário) ===== */
+
+.create-card {
+    background: #ffffff;
+    border-radius: 18px;
+    /* menos “altura” e mais lateral */
+    padding: 28px 36px 32px;
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    align-items: stretch;
+    gap: 24px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.16);
+}
+
+/* Coluna da imagem */
+.img-col {
+    flex: 0 0 40%; /* 40% imagem, 60% formulário */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 12px;
+}
+
+.img-new {
+    width: 100%;
+    max-width: 380px; /* imagem mais contida */
+    height: auto;
+    border-radius: 14px;
+}
+
+/* Coluna do formulário */
+.form-col {
+    flex: 0 0 60%;
+    padding: 8px 12px;
+}
+
+/* Título e subtítulo */
+.create-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.create-subtitle {
+    font-size: 0.94rem;
+    color: #64748b;
+    margin-bottom: 24px; /* mais espaço antes dos campos */
+}
+
+/* ===== Campos do formulário ===== */
+
+.form-label {
+    font-weight: 600;
+    color: #475569;
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+}
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+    padding: 10px 14px;
+    border: 1px solid #cdd3dc;
+    transition: 0.2s;
+    font-size: 0.95rem;
+}
+
+    .form-control:focus,
+    .form-select:focus {
+        border-color: #0047AB;
+        box-shadow: 0 0 0 0.15rem rgba(0, 71, 171, 0.23);
+        outline: none;
+    }
+
+/* Pequeno respiro entre os grupos de campos */
+.form-group + .form-group {
+    margin-top: 10px;
+}
+
+/* ===== Botão Create ===== */
+
+.button-create {
+    background: #0047AB;
+    color: #ffffff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-top: 18px;
+    min-width: 140px;
+    font-size: 0.96rem;
+    box-shadow: 0 4px 10px rgba(0, 71, 171, 0.4);
+}
+
+    .button-create:hover {
+        background: #00398e;
+    }
+
+/* ===== Responsividade ===== */
+
+@media (max-width: 992px) {
+    .create-card {
+        flex-direction: column;
+        text-align: left;
+        padding: 22px 20px 26px;
+    }
+
+    .img-col, .form-col {
+        flex: 0 0 100%;
+    }
+
+    .img-col {
+        order: 2; /* prioriza o formulário no mobile */
+        margin-top: 12px;
+        text-align: center;
+    }
+
+    .img-new {
+        max-width: 320px;
+    }
+
+    .create-title,
+    .create-subtitle {
+        text-align: left;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .tab {
+        padding: 0 18px;
+        height: 72px;
+    }
+
+    .img-logo {
+        width: 52px;
+        height: 52px;
+    }
+
+    .create-card {
+        padding: 18px 16px 22px;
+        border-radius: 14px;
+    }
+}

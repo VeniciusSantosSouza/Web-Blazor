@@ -1,0 +1,161 @@
+﻿@page "/users"
+@inject Tickets.Web.Services.UserListService UserListService
+@using Tickets.Web.Models.Dto
+
+<link href="css/users/users.css" rel="stylesheet" />
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar d-flex flex-column">
+
+        <div class="sidebar-header d-flex align-items-center">
+            <img src="Imgs/Logo/Logolmg.png" class="sidebar-logo" alt="Logo do sistema" />
+            <span class="sidebar-title">HelpMind</span>
+        </div>
+
+        <nav class="sidebar-nav flex-grow-1">
+            <NavLink href="/telaPrincipal" class="sidebar-link">
+                <span class="sidebar-link-text">Início</span>
+            </NavLink>
+
+            <NavLink href="/users" Match="NavLinkMatch.All" class="sidebar-link">
+                <span class="sidebar-link-text">Usuários</span>
+            </NavLink>
+
+            <NavLink href="/chamados" class="sidebar-link">
+                <span class="sidebar-link-text">Chamados</span>
+            </NavLink>
+        </nav>
+
+        <div class="sidebar-footer">
+            <span class="sidebar-footer-text">v1.0.0</span>
+        </div>
+    </aside>
+
+    <!-- ÁREA PRINCIPAL -->
+    <div class="main">
+
+        <!-- TOPBAR -->
+        <header class="topbar d-flex justify-content-between align-items-center">
+            <div>
+                <h1 class="topbar-title">Usuários</h1>
+                <p class="topbar-subtitle">Gerencie os usuários cadastrados no sistema.</p>
+            </div>
+
+            <div class="topbar-actions d-flex align-items-center gap-2">
+                <NavLink href="/telaPrincipal" class="btn-ghost">
+                    <i class="bi bi-house-door me-1"></i> Home
+                </NavLink>
+                <NavLink href="/usercreate" class="btn-primary">
+                    <i class="bi bi-person-plus-fill me-1"></i> New User
+                </NavLink>
+            </div>
+        </header>
+
+        <!-- CONTEÚDO -->
+        <main class="content">
+
+            <section class="content-header">
+                <h2 class="section-title">Lista de usuários</h2>
+                <p class="section-subtitle">
+                    Visualize, edite ou remova usuários. Use os botões de ação na última coluna.
+                </p>
+            </section>
+
+            <section class="table-section">
+                <div class="table-card">
+                    @if (users == null)
+                    {
+                        <div class="state-message text-center">
+                            <div class="spinner-border text-primary mb-2" role="status">
+                                <span class="visually-hidden">Loading...</span>
+                            </div>
+                            <p>Loading users...</p>
+                        </div>
+                    }
+                    else if (!users.Any())
+                    {
+                        <div class="state-message text-center">
+                            <h5 class="nousers">No users found.</h5>
+                            <img src="Imgs/PagesImages/User/Users/not-found.png" class="notfound-img" alt="No users" />
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle mb-0 users-table">
+                                <thead>
+                                    <tr>
+                                        <th>#</th>
+                                        <th>Name</th>
+                                        <th>Email</th>
+                                        <th>Department</th>
+                                        <th>Status</th>
+                                        <th>Profile</th>
+                                        <th class="text-center">Edit</th>
+                                        <th class="text-center">Delete</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var user in users)
+                                    {
+                                        <tr>
+                                            <th scope="row">@user.Id</th>
+                                            <td>@user.Nome</td>
+                                            <td>@user.Email</td>
+                                            <td>@user.Departament</td>
+                                            <td>
+                                                <span class="badge @(user.Blocked ? "badge-blocked" : "badge-active")">
+                                                    @(user.Blocked ? "Blocked" : "Active")
+                                                </span>
+                                            </td>
+                                            <td>@user.Profile</td>
+                                            <td class="text-center">
+                                                <NavLink href="@($"/useredit/{user.Id}")" class="button-edit">
+                                                    <i class="bi bi-pencil-square"></i>
+                                                </NavLink>
+                                            </td>
+                                            <td class="text-center">
+                                                <button class="button-delete"
+                                                        type="button"
+                                                        title="Delete"
+                                                        @onclick="() => DeleteUser(user.Id)">
+                                                    <i class="bi bi-x-lg"></i>
+                                                </button>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
+                </div>
+            </section>
+
+        </main>
+    </div>
+</div>
+
+@code {
+    private List<UserListDto> users;
+
+    protected override async Task OnInitializedAsync()
+    {
+        users = await UserListService.GetAllUsersAsync();
+    }
+
+    private async Task DeleteUser(int id)
+    {
+        var userToDelete = users.FirstOrDefault(u => u.Id == id);
+        if (userToDelete != null)
+        {
+            var deleted = await UserListService.DeleteUserAsync(id);
+            if (deleted)
+            {
+                users.Remove(userToDelete);
+                StateHasChanged();
+            }
+        }
+    }
+}
